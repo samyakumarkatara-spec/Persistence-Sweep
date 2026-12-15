@@ -1,0 +1,230 @@
+[
+  {
+    "key": "CREDENTIAL_REMOVED:bfe98f8c-0524-437f-a322-e96d33bf9157:69f44612-6201-49d3-a9ac-0f03dee0a843",
+    "label": "benign",
+    "technique": null,
+    "note": "secret rotation"
+  },
+  {
+    "key": "CREDENTIAL_ADDED:bfe98f8c-0524-437f-a322-e96d33bf9157:4109d8d6-5f7b-47b8-8485-c04f911f52dc",
+    "label": "benign",
+    "technique": null,
+    "note": "secret rotation"
+  },
+  {
+    "key": "CREDENTIAL_REMOVED:47d7df79-0c5b-4c59-9ab0-792946709312:a97766fb-d5ad-4360-8d36-ce2c1a09a840",
+    "label": "benign",
+    "technique": null,
+    "note": "secret rotation"
+  },
+  {
+    "key": "CREDENTIAL_ADDED:47d7df79-0c5b-4c59-9ab0-792946709312:2f8c6c08-3f57-43ea-b07c-5f3d32fe1f36",
+    "label": "benign",
+    "technique": null,
+    "note": "secret rotation"
+  },
+  {
+    "key": "CREDENTIAL_REMOVED:535b6a43-7178-4a0a-9038-f0b5e998d0ee:9b2bd6c0-816b-4e06-b92e-23399ccea098",
+    "label": "benign",
+    "technique": null,
+    "note": "secret rotation"
+  },
+  {
+    "key": "CREDENTIAL_ADDED:535b6a43-7178-4a0a-9038-f0b5e998d0ee:e8566431-e258-4268-8806-d26f27401fa0",
+    "label": "benign",
+    "technique": null,
+    "note": "secret rotation"
+  },
+  {
+    "key": "CREDENTIAL_REMOVED:1ce3bc0c-1075-4c97-b5f5-54ed83239ef5:3a828159-c9d2-4950-ab25-f8a1fc2e6a59",
+    "label": "benign",
+    "technique": null,
+    "note": "secret rotation"
+  },
+  {
+    "key": "CREDENTIAL_ADDED:1ce3bc0c-1075-4c97-b5f5-54ed83239ef5:406c6132-6564-4134-9097-0046538ae1c1",
+    "label": "benign",
+    "technique": null,
+    "note": "secret rotation"
+  },
+  {
+    "key": "CREDENTIAL_REMOVED:59b44e92-effd-4eea-a842-bc19796f74ad:2188287e-8c5c-415f-8c74-fc1e27e9e06f",
+    "label": "benign",
+    "technique": null,
+    "note": "secret rotation"
+  },
+  {
+    "key": "CREDENTIAL_ADDED:59b44e92-effd-4eea-a842-bc19796f74ad:cef61d03-a64e-4996-bb3b-c81386bc2b99",
+    "label": "benign",
+    "technique": null,
+    "note": "secret rotation"
+  },
+  {
+    "key": "CREDENTIAL_ADDED:94db5f8f-1319-4424-b5f1-0300ee379c65:1a327537-097a-4942-bdaf-451376c32dcd",
+    "label": "benign",
+    "technique": null,
+    "note": "certificate renewal with overlap (hard negative)"
+  },
+  {
+    "key": "CREDENTIAL_ADDED:736b96a0-692f-4360-bb7b-738eeef795cd:d72eb3a1-3b2a-421a-91b0-b70be200d218",
+    "label": "benign",
+    "technique": null,
+    "note": "certificate renewal with overlap (hard negative)"
+  },
+  {
+    "key": "APP_CREATED:99b9ede7-3087-4e35-8ce6-6f731e84fb36:-",
+    "label": "benign",
+    "technique": null,
+    "note": "new internal app"
+  },
+  {
+    "key": "SP_CREATED:2d819d38-ddba-4547-833e-469f5f4aebeb:-",
+    "label": "benign",
+    "technique": null,
+    "note": "new internal app"
+  },
+  {
+    "key": "APP_ROLE_ASSIGNED:2d819d38-ddba-4547-833e-469f5f4aebeb:c6664843-428b-4773-9a60-f91972f92026",
+    "label": "benign",
+    "technique": null,
+    "note": "low-privilege permission"
+  },
+  {
+    "key": "APP_CREATED:5985ea3f-9eb4-492e-b5af-4c8a989d181c:-",
+    "label": "benign",
+    "technique": null,
+    "note": "new internal app"
+  },
+  {
+    "key": "SP_CREATED:414205c6-fff7-4a0d-b437-ccaa0b4e7f7c:-",
+    "label": "benign",
+    "technique": null,
+    "note": "new internal app"
+  },
+  {
+    "key": "APP_ROLE_ASSIGNED:414205c6-fff7-4a0d-b437-ccaa0b4e7f7c:a6d21040-bb73-42c1-9973-cf5c09c9d592",
+    "label": "benign",
+    "technique": null,
+    "note": "low-privilege permission"
+  },
+  {
+    "key": "APP_CREATED:4fec0f40-9efa-4292-af65-ab4e5f2ee40d:-",
+    "label": "benign",
+    "technique": null,
+    "note": "approved new app with mail access (hard negative)"
+  },
+  {
+    "key": "SP_CREATED:687dd512-1032-488d-bbc7-1df38c4caa83:-",
+    "label": "benign",
+    "technique": null,
+    "note": "approved new app with mail access (hard negative)"
+  },
+  {
+    "key": "APP_ROLE_ASSIGNED:687dd512-1032-488d-bbc7-1df38c4caa83:a9fda2ef-6532-4a48-8bbc-6c9419f48c75",
+    "label": "benign",
+    "technique": null,
+    "note": "approved new app with mail access (hard negative)"
+  },
+  {
+    "key": "OWNER_REMOVED:b34e8ece-7e9e-451d-9212-824c83c8cb28:92276658-1e27-41c0-8a6a-63ec24ede6a4",
+    "label": "benign",
+    "technique": null,
+    "note": "ownership handover"
+  },
+  {
+    "key": "OWNER_ADDED:b34e8ece-7e9e-451d-9212-824c83c8cb28:0cb1e29c-658c-4a14-95e6-0af593bd04cf",
+    "label": "benign",
+    "technique": null,
+    "note": "ownership handover"
+  },
+  {
+    "key": "OWNER_REMOVED:f8be8831-f237-445a-8d02-c5e116353d03:92276658-1e27-41c0-8a6a-63ec24ede6a4",
+    "label": "benign",
+    "technique": null,
+    "note": "ownership handover"
+  },
+  {
+    "key": "OWNER_ADDED:f8be8831-f237-445a-8d02-c5e116353d03:36f675cc-81e7-4ef5-a8e2-5d940ed90475",
+    "label": "benign",
+    "technique": null,
+    "note": "ownership handover"
+  },
+  {
+    "key": "GRANT_ADDED:023a80a2-2ed5-4b12-bf1d-490eed97ec76:29e78b06-a72e-4508-9755-c6de88b409c8",
+    "label": "benign",
+    "technique": null,
+    "note": "single-user consent, low scope"
+  },
+  {
+    "key": "APP_DELETED:a48c1d5c-a1fe-4624-9df2-025f0bf7a4bd:-",
+    "label": "benign",
+    "technique": null,
+    "note": "decommissioned app"
+  },
+  {
+    "key": "SP_DELETED:b16107f1-be43-4c7b-a6ca-f4a341023aed:-",
+    "label": "benign",
+    "technique": null,
+    "note": "decommissioned app"
+  },
+  {
+    "key": "APP_ROLE_REMOVED:b16107f1-be43-4c7b-a6ca-f4a341023aed:44ce4ab3-7c5d-42dc-8f87-7ae37b7fec4b",
+    "label": "benign",
+    "technique": null,
+    "note": "decommissioned app"
+  },
+  {
+    "key": "APP_ROLE_REMOVED:b16107f1-be43-4c7b-a6ca-f4a341023aed:b1330c3f-197a-44e2-ac08-4ba5f8f659ac",
+    "label": "benign",
+    "technique": null,
+    "note": "decommissioned app"
+  },
+  {
+    "key": "CREDENTIAL_ADDED:830e07bc-1e39-4f10-92bd-4acefaecbd38:4ebe9880-aaf5-486e-8886-6d48fcfd36d1",
+    "label": "malicious",
+    "technique": "T1098.001",
+    "note": "second secret on dormant high-privilege app"
+  },
+  {
+    "key": "DIRECTORY_ROLE_ASSIGNED:4d307fe4-8998-4c50-82ad-9d2b004b7fd0:5b7042df-e239-43d7-9107-756fbece7145",
+    "label": "malicious",
+    "technique": "T1098.003",
+    "note": "privileged directory role on a service principal"
+  },
+  {
+    "key": "APP_CREATED:327bcda3-a4fc-4621-9d20-c6a6cd5e4aa0:-",
+    "label": "malicious",
+    "technique": "T1136.003",
+    "note": "new app with tenant-wide permissions"
+  },
+  {
+    "key": "SP_CREATED:6c7b31e2-2814-4437-a6d1-43186f25630d:-",
+    "label": "malicious",
+    "technique": "T1136.003",
+    "note": "new app with tenant-wide permissions"
+  },
+  {
+    "key": "APP_ROLE_ASSIGNED:6c7b31e2-2814-4437-a6d1-43186f25630d:67fde1c3-172a-490a-9203-acfe1d10e931",
+    "label": "malicious",
+    "technique": "T1136.003",
+    "note": "Directory.ReadWrite.All granted to new app"
+  },
+  {
+    "key": "APP_ROLE_ASSIGNED:6c7b31e2-2814-4437-a6d1-43186f25630d:75fdf37c-5d5e-41ad-a201-aafd93ea6a94",
+    "label": "malicious",
+    "technique": "T1136.003",
+    "note": "Mail.ReadWrite granted to new app"
+  },
+  {
+    "key": "SP_CREATED:8d323d9e-0d3b-48ee-83cc-2f9b21460c5a:-",
+    "label": "malicious",
+    "technique": "T1528",
+    "note": "unknown multi-tenant app appears"
+  },
+  {
+    "key": "GRANT_ADDED:8d323d9e-0d3b-48ee-83cc-2f9b21460c5a:81247dd4-bcbc-48a3-9eef-9b8bed5ec904",
+    "label": "malicious",
+    "technique": "T1528",
+    "note": "admin consent to mail and files for unknown app"
+  }
+]

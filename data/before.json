@@ -1,0 +1,1984 @@
+{
+  "tenantId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+  "capturedAt": "2026-12-01T00:00:00Z",
+  "applications": [
+    {
+      "id": "830e07bc-1e39-4f10-92bd-4acefaecbd38",
+      "appId": "9be4bcfc-49b6-4a08-b2e6-cc3ababced20",
+      "displayName": "legacy-mail-archiver",
+      "createdDateTime": "2021-09-18T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "5790f82e-c1d3-4cff-aa3a-f4d46b0a18e8",
+          "displayName": "secret-1",
+          "startDateTime": "2021-09-18T00:00:00Z",
+          "endDateTime": "2023-09-18T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "36f675cc-81e7-4ef5-a8e2-5d940ed90475"
+      ]
+    },
+    {
+      "id": "8ca81811-66d2-4876-b2fd-f2022a96fb1a",
+      "appId": "14a0f9e7-7f1b-403c-9f15-82b0eab477d2",
+      "displayName": "inventory-sync",
+      "createdDateTime": "2024-02-21T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "d1bc52d9-230d-477e-a225-71594720771f",
+          "displayName": "secret-1",
+          "startDateTime": "2024-02-21T00:00:00Z",
+          "endDateTime": "2026-02-20T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "a170b338-3926-4059-b28c-105d1fb17c23"
+      ]
+    },
+    {
+      "id": "254b0c4e-010c-4759-882c-9cbc43435cc5",
+      "appId": "2eae05cf-96d0-4c5f-94c2-8c2e7c26847f",
+      "displayName": "inventory-pipeline",
+      "createdDateTime": "2025-01-23T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "9c1caaf7-5e87-46ed-88da-f4016b4013ef",
+          "displayName": "secret-1",
+          "startDateTime": "2025-01-23T00:00:00Z",
+          "endDateTime": "2027-01-23T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "8e81973e-0bec-47b0-b898-d190f9ebdacc"
+      ]
+    },
+    {
+      "id": "0fef7928-6683-4886-a260-cd0b7b45145c",
+      "appId": "1a81682c-64e5-4cad-a623-7a0465e7e423",
+      "displayName": "inventory-exporter",
+      "createdDateTime": "2023-03-27T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "3571810a-fc13-4d0d-913d-b17d30cbc97d",
+          "displayName": "secret-1",
+          "startDateTime": "2023-03-27T00:00:00Z",
+          "endDateTime": "2025-03-26T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "0fd630f1-f29d-4da9-953f-48f1a09f76b5"
+      ]
+    },
+    {
+      "id": "5d39d0a8-9a2e-480f-98ee-8571f4998d7c",
+      "appId": "4093f6de-a268-4a87-a607-679d6050914a",
+      "displayName": "ci-bot",
+      "createdDateTime": "2025-03-16T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "d953ee26-1d87-4ec3-9f72-96ab7961fd92",
+          "displayName": "secret-1",
+          "startDateTime": "2025-03-16T00:00:00Z",
+          "endDateTime": "2027-03-16T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [
+        {
+          "keyId": "774b15d7-fa52-4ba3-be3b-fada7cf20724",
+          "displayName": "cert-1",
+          "startDateTime": "2025-03-16T00:00:00Z",
+          "endDateTime": "2026-03-16T00:00:00Z",
+          "type": "AsymmetricX509Cert",
+          "usage": "Verify"
+        }
+      ],
+      "owners": [
+        "0fd630f1-f29d-4da9-953f-48f1a09f76b5"
+      ]
+    },
+    {
+      "id": "8b0d590b-b0a8-44e5-a587-be6b5c9bcf35",
+      "appId": "873be078-f3b7-450d-b373-ca533488f876",
+      "displayName": "helpdesk-pipeline",
+      "createdDateTime": "2023-06-23T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "87322e25-c215-482a-86ec-41adea057543",
+          "displayName": "secret-1",
+          "startDateTime": "2023-06-23T00:00:00Z",
+          "endDateTime": "2025-06-22T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "8d116ece-1738-47d9-bd9c-172411e20b8f"
+      ]
+    },
+    {
+      "id": "332dd331-3a0b-4965-8da6-c6fdbd685167",
+      "appId": "66934036-d17e-4497-bd48-82a5ce5b2a92",
+      "displayName": "monitoring-connector",
+      "createdDateTime": "2022-12-07T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "bb2313f5-5b06-458e-be26-f36a8483f8b8",
+          "displayName": "secret-1",
+          "startDateTime": "2022-12-07T00:00:00Z",
+          "endDateTime": "2024-12-06T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "d23f0824-128b-4f33-8c5c-7fd0a6a3a450"
+      ]
+    },
+    {
+      "id": "7b8f2ab5-3451-4013-9675-f6ad325b55dd",
+      "appId": "78572976-3a12-417c-9a26-f88938703800",
+      "displayName": "helpdesk-bot",
+      "createdDateTime": "2024-04-29T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "9c3a23cd-e67a-4b75-bc39-47249fc2d0a1",
+          "displayName": "secret-1",
+          "startDateTime": "2024-04-29T00:00:00Z",
+          "endDateTime": "2026-04-29T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "d23f0824-128b-4f33-8c5c-7fd0a6a3a450"
+      ]
+    },
+    {
+      "id": "f8be8831-f237-445a-8d02-c5e116353d03",
+      "appId": "551fd8f9-a2c6-4e45-8a04-c79f6f15b6ad",
+      "displayName": "intranet-connector",
+      "createdDateTime": "2023-09-09T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "66c1494e-7691-406f-a555-abfeb8c9817a",
+          "displayName": "secret-1",
+          "startDateTime": "2023-09-09T00:00:00Z",
+          "endDateTime": "2025-09-08T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "92276658-1e27-41c0-8a6a-63ec24ede6a4"
+      ]
+    },
+    {
+      "id": "59b44e92-effd-4eea-a842-bc19796f74ad",
+      "appId": "faf55496-988a-43fb-9396-30d69c9011ef",
+      "displayName": "backup-exporter",
+      "createdDateTime": "2022-09-10T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "2188287e-8c5c-415f-8c74-fc1e27e9e06f",
+          "displayName": "secret-1",
+          "startDateTime": "2022-09-10T00:00:00Z",
+          "endDateTime": "2024-09-09T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "d23f0824-128b-4f33-8c5c-7fd0a6a3a450"
+      ]
+    },
+    {
+      "id": "53740902-9620-4f0d-8380-84a03d93fd4c",
+      "appId": "804c25d6-4aff-4cd1-b678-bc8d40783f0a",
+      "displayName": "hr-exporter",
+      "createdDateTime": "2025-03-09T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "d58dcdb4-6b44-4806-8b5a-b3ee4265bb31",
+          "displayName": "secret-1",
+          "startDateTime": "2025-03-09T00:00:00Z",
+          "endDateTime": "2027-03-09T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "36f675cc-81e7-4ef5-a8e2-5d940ed90475"
+      ]
+    },
+    {
+      "id": "b9a6442e-9e7d-4b37-b936-d536243d3570",
+      "appId": "2c1eea1f-2659-44a7-8c96-6f46c6aa7d55",
+      "displayName": "intranet-pipeline",
+      "createdDateTime": "2022-12-16T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "537390e5-0fcf-41ca-8e75-2fdf1ece615d",
+          "displayName": "secret-1",
+          "startDateTime": "2022-12-16T00:00:00Z",
+          "endDateTime": "2024-12-15T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "6b4cb242-4a23-4596-a217-beaddbc496cb"
+      ]
+    },
+    {
+      "id": "535b6a43-7178-4a0a-9038-f0b5e998d0ee",
+      "appId": "e4ddf9b9-c28e-4907-8722-35c28fcd7f40",
+      "displayName": "payroll-sync",
+      "createdDateTime": "2023-07-11T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "9b2bd6c0-816b-4e06-b92e-23399ccea098",
+          "displayName": "secret-1",
+          "startDateTime": "2023-07-11T00:00:00Z",
+          "endDateTime": "2025-07-10T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "0cb1e29c-658c-4a14-95e6-0af593bd04cf"
+      ]
+    },
+    {
+      "id": "abd0d7fb-1292-4185-90e4-0d54712ea6b3",
+      "appId": "6471fde4-1f22-4dd0-aaa8-b9e0231b3e14",
+      "displayName": "billing-bot",
+      "createdDateTime": "2025-03-27T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "3672d6ae-12b8-4aed-ada7-9a873d9a8079",
+          "displayName": "secret-1",
+          "startDateTime": "2025-03-27T00:00:00Z",
+          "endDateTime": "2027-03-27T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "6b4cb242-4a23-4596-a217-beaddbc496cb"
+      ]
+    },
+    {
+      "id": "aaf719f3-fd68-473b-a9ac-f1a57cbd1f5a",
+      "appId": "e28af604-65f4-4986-9818-9af4f3d74f82",
+      "displayName": "monitoring-sync",
+      "createdDateTime": "2025-02-20T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "b4d19ec1-2955-46f0-b945-336bd51b1815",
+          "displayName": "secret-1",
+          "startDateTime": "2025-02-20T00:00:00Z",
+          "endDateTime": "2027-02-20T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [
+        {
+          "keyId": "67601367-83fe-417b-be7b-8ae46e7836a4",
+          "displayName": "cert-1",
+          "startDateTime": "2025-02-20T00:00:00Z",
+          "endDateTime": "2026-02-20T00:00:00Z",
+          "type": "AsymmetricX509Cert",
+          "usage": "Verify"
+        }
+      ],
+      "owners": [
+        "90c192cf-d3ac-44af-8f21-ddb66cad4a26"
+      ]
+    },
+    {
+      "id": "1ce3bc0c-1075-4c97-b5f5-54ed83239ef5",
+      "appId": "4ba2e161-9fb9-4f50-8476-8b8c54dd0ba5",
+      "displayName": "procurement-bot",
+      "createdDateTime": "2026-04-08T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "3a828159-c9d2-4950-ab25-f8a1fc2e6a59",
+          "displayName": "secret-1",
+          "startDateTime": "2026-04-08T00:00:00Z",
+          "endDateTime": "2028-04-07T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "9531985d-5d9d-49f8-9818-e811892f902b"
+      ]
+    },
+    {
+      "id": "b34e8ece-7e9e-451d-9212-824c83c8cb28",
+      "appId": "eb4ed2e3-895e-4b6b-a63c-fa5e67ec326a",
+      "displayName": "inventory-bot",
+      "createdDateTime": "2022-07-31T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "0eba0ea8-4770-4087-96e6-fec353b97377",
+          "displayName": "secret-1",
+          "startDateTime": "2022-07-31T00:00:00Z",
+          "endDateTime": "2024-07-30T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "92276658-1e27-41c0-8a6a-63ec24ede6a4"
+      ]
+    },
+    {
+      "id": "449274d2-ea59-479a-ad3a-32a86af25748",
+      "appId": "8d959c31-fe8a-44a1-96d2-a68c02f4b342",
+      "displayName": "ticketing-sync",
+      "createdDateTime": "2025-09-08T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "86e3e726-0b0f-473b-a114-e0689f27f52c",
+          "displayName": "secret-1",
+          "startDateTime": "2025-09-08T00:00:00Z",
+          "endDateTime": "2027-09-08T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "92276658-1e27-41c0-8a6a-63ec24ede6a4"
+      ]
+    },
+    {
+      "id": "4540f426-2d8a-48c0-ac12-7e938005ce74",
+      "appId": "721888ff-4a3a-4f99-b4b3-ff60c26e7a42",
+      "displayName": "hr-pipeline",
+      "createdDateTime": "2024-08-29T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "fe977c56-04a6-4651-8dbd-e74758d50f1b",
+          "displayName": "secret-1",
+          "startDateTime": "2024-08-29T00:00:00Z",
+          "endDateTime": "2026-08-29T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [
+        {
+          "keyId": "04b8157d-03ed-4920-8975-8340401d68fb",
+          "displayName": "cert-1",
+          "startDateTime": "2024-08-29T00:00:00Z",
+          "endDateTime": "2025-08-29T00:00:00Z",
+          "type": "AsymmetricX509Cert",
+          "usage": "Verify"
+        }
+      ],
+      "owners": [
+        "92276658-1e27-41c0-8a6a-63ec24ede6a4"
+      ]
+    },
+    {
+      "id": "d510bb04-32d9-4dcd-97bb-7d973ac4da9a",
+      "appId": "fb813921-3716-4c16-b00f-d7bb4ecadea2",
+      "displayName": "analytics-connector",
+      "createdDateTime": "2024-03-01T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "a2cf62ba-ba95-4810-b4eb-f4b6e1c60aa3",
+          "displayName": "secret-1",
+          "startDateTime": "2024-03-01T00:00:00Z",
+          "endDateTime": "2026-03-01T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [
+        {
+          "keyId": "58f92dea-fd4b-4030-a79a-44dd23c49cae",
+          "displayName": "cert-1",
+          "startDateTime": "2024-03-01T00:00:00Z",
+          "endDateTime": "2025-03-01T00:00:00Z",
+          "type": "AsymmetricX509Cert",
+          "usage": "Verify"
+        }
+      ],
+      "owners": [
+        "d23f0824-128b-4f33-8c5c-7fd0a6a3a450"
+      ]
+    },
+    {
+      "id": "72218fdc-44df-46ff-a854-14242f733b05",
+      "appId": "759eb559-0b94-4f3a-8b05-e1aeb153d69c",
+      "displayName": "intranet-sync",
+      "createdDateTime": "2023-01-05T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "f637a468-5d38-4e06-8363-e5d900ed6b02",
+          "displayName": "secret-1",
+          "startDateTime": "2023-01-05T00:00:00Z",
+          "endDateTime": "2025-01-04T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "90c192cf-d3ac-44af-8f21-ddb66cad4a26"
+      ]
+    },
+    {
+      "id": "3f88af59-3373-4dcc-a7f0-c99e80b5244a",
+      "appId": "4767e1fa-7982-4eb2-9579-da0a61b2480c",
+      "displayName": "billing-exporter",
+      "createdDateTime": "2026-05-13T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "17420e94-0144-402b-86b7-89ef81365acc",
+          "displayName": "secret-1",
+          "startDateTime": "2026-05-13T00:00:00Z",
+          "endDateTime": "2028-05-12T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "8d116ece-1738-47d9-bd9c-172411e20b8f"
+      ]
+    },
+    {
+      "id": "e10c167d-c8b6-4aff-b74b-589be48e9e02",
+      "appId": "a854c834-27be-4ab1-8023-6e49da6e6d8e",
+      "displayName": "inventory-connector",
+      "createdDateTime": "2023-02-01T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "537d9128-c3a9-4889-a3b7-59f598b81c66",
+          "displayName": "secret-1",
+          "startDateTime": "2023-02-01T00:00:00Z",
+          "endDateTime": "2025-01-31T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [
+        {
+          "keyId": "26433798-7e83-4904-bc17-3498b87e4e2b",
+          "displayName": "cert-1",
+          "startDateTime": "2023-02-01T00:00:00Z",
+          "endDateTime": "2024-02-01T00:00:00Z",
+          "type": "AsymmetricX509Cert",
+          "usage": "Verify"
+        }
+      ],
+      "owners": [
+        "8d116ece-1738-47d9-bd9c-172411e20b8f"
+      ]
+    },
+    {
+      "id": "a4946d15-b17d-4255-b4c1-8226aed23b0f",
+      "appId": "b6104b84-e490-4d49-8c47-93d795850e21",
+      "displayName": "helpdesk-connector",
+      "createdDateTime": "2026-04-13T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "0ab77988-07fa-42f7-95c8-91ff3add6527",
+          "displayName": "secret-1",
+          "startDateTime": "2026-04-13T00:00:00Z",
+          "endDateTime": "2028-04-12T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [
+        {
+          "keyId": "f5a2d879-5c57-432b-a31a-49dd22126540",
+          "displayName": "cert-1",
+          "startDateTime": "2026-04-13T00:00:00Z",
+          "endDateTime": "2027-04-13T00:00:00Z",
+          "type": "AsymmetricX509Cert",
+          "usage": "Verify"
+        }
+      ],
+      "owners": [
+        "9531985d-5d9d-49f8-9818-e811892f902b"
+      ]
+    },
+    {
+      "id": "1789819f-8902-4afc-a5d9-fe8180c2b5f1",
+      "appId": "eeb89ff1-bf8e-41aa-91f2-d44dcc35e834",
+      "displayName": "backup-pipeline",
+      "createdDateTime": "2026-05-09T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "bee80626-10e8-4d01-86a7-4a63a8c7d9e0",
+          "displayName": "secret-1",
+          "startDateTime": "2026-05-09T00:00:00Z",
+          "endDateTime": "2028-05-08T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "92276658-1e27-41c0-8a6a-63ec24ede6a4"
+      ]
+    },
+    {
+      "id": "a48c1d5c-a1fe-4624-9df2-025f0bf7a4bd",
+      "appId": "c458272f-498d-4fa8-af06-bcf7e91457db",
+      "displayName": "billing-pipeline",
+      "createdDateTime": "2025-12-09T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "25bda659-9986-48e0-93d5-316f32c32444",
+          "displayName": "secret-1",
+          "startDateTime": "2025-12-09T00:00:00Z",
+          "endDateTime": "2027-12-09T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "90c192cf-d3ac-44af-8f21-ddb66cad4a26"
+      ]
+    },
+    {
+      "id": "1e563408-c465-4cde-b762-00b5774510ca",
+      "appId": "76f4251e-4919-41a1-843b-aee9b578909c",
+      "displayName": "ci-exporter",
+      "createdDateTime": "2023-08-17T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "33020ccd-8c90-473e-a4c7-17fdfe48ef63",
+          "displayName": "secret-1",
+          "startDateTime": "2023-08-17T00:00:00Z",
+          "endDateTime": "2025-08-16T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "8d116ece-1738-47d9-bd9c-172411e20b8f"
+      ]
+    },
+    {
+      "id": "94db5f8f-1319-4424-b5f1-0300ee379c65",
+      "appId": "f21201e4-eaa3-456c-b5b7-e44863087e52",
+      "displayName": "procurement-connector",
+      "createdDateTime": "2023-11-07T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "86292bb5-bf5b-411b-a449-1df6171e1a8c",
+          "displayName": "secret-1",
+          "startDateTime": "2023-11-07T00:00:00Z",
+          "endDateTime": "2025-11-06T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "8d116ece-1738-47d9-bd9c-172411e20b8f"
+      ]
+    },
+    {
+      "id": "00721f84-54d1-4c6b-9719-61891ef3ea44",
+      "appId": "50ea7da7-6048-4e15-980d-c5ab6a8ad9cb",
+      "displayName": "hr-connector",
+      "createdDateTime": "2022-04-17T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "d6cff718-5699-48f6-8030-1b2153158ce4",
+          "displayName": "secret-1",
+          "startDateTime": "2022-04-17T00:00:00Z",
+          "endDateTime": "2024-04-16T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "a170b338-3926-4059-b28c-105d1fb17c23"
+      ]
+    },
+    {
+      "id": "47d7df79-0c5b-4c59-9ab0-792946709312",
+      "appId": "c172b298-6d94-4d6d-ace8-07995c57722e",
+      "displayName": "ticketing-connector",
+      "createdDateTime": "2023-01-25T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "a97766fb-d5ad-4360-8d36-ce2c1a09a840",
+          "displayName": "secret-1",
+          "startDateTime": "2023-01-25T00:00:00Z",
+          "endDateTime": "2025-01-24T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "8d116ece-1738-47d9-bd9c-172411e20b8f"
+      ]
+    },
+    {
+      "id": "736b96a0-692f-4360-bb7b-738eeef795cd",
+      "appId": "0caa7612-14a0-400b-b835-e8a534145e87",
+      "displayName": "procurement-sync",
+      "createdDateTime": "2023-04-07T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "a4fd57c5-2379-4d45-80ae-d9c59d6b023f",
+          "displayName": "secret-1",
+          "startDateTime": "2023-04-07T00:00:00Z",
+          "endDateTime": "2025-04-06T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [
+        {
+          "keyId": "0c89c001-7c4e-4603-8944-f2cede962a6d",
+          "displayName": "cert-1",
+          "startDateTime": "2023-04-07T00:00:00Z",
+          "endDateTime": "2024-04-06T00:00:00Z",
+          "type": "AsymmetricX509Cert",
+          "usage": "Verify"
+        }
+      ],
+      "owners": [
+        "0cb1e29c-658c-4a14-95e6-0af593bd04cf"
+      ]
+    },
+    {
+      "id": "35372235-133e-4153-a962-59c8a4a915d0",
+      "appId": "2ad64ce9-1ea7-4228-a4f5-4969ab3b74fe",
+      "displayName": "crm-sync",
+      "createdDateTime": "2023-08-30T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "7f405bc8-cfd3-4d72-a7ec-fd0c8027a2a2",
+          "displayName": "secret-1",
+          "startDateTime": "2023-08-30T00:00:00Z",
+          "endDateTime": "2025-08-29T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [
+        {
+          "keyId": "e8009d90-73f6-453d-b853-933d8ce621ef",
+          "displayName": "cert-1",
+          "startDateTime": "2023-08-30T00:00:00Z",
+          "endDateTime": "2024-08-29T00:00:00Z",
+          "type": "AsymmetricX509Cert",
+          "usage": "Verify"
+        }
+      ],
+      "owners": [
+        "90c192cf-d3ac-44af-8f21-ddb66cad4a26"
+      ]
+    },
+    {
+      "id": "bfe98f8c-0524-437f-a322-e96d33bf9157",
+      "appId": "91d277f2-cf32-4d63-8223-b8aa5e49422a",
+      "displayName": "payroll-bot",
+      "createdDateTime": "2024-07-31T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "69f44612-6201-49d3-a9ac-0f03dee0a843",
+          "displayName": "secret-1",
+          "startDateTime": "2024-07-31T00:00:00Z",
+          "endDateTime": "2026-07-31T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "92276658-1e27-41c0-8a6a-63ec24ede6a4"
+      ]
+    },
+    {
+      "id": "6e8cd94e-7223-468a-a552-9b0566567bc4",
+      "appId": "627292f8-3f9a-4884-a594-09c145619fc0",
+      "displayName": "ticketing-exporter",
+      "createdDateTime": "2025-02-27T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "d07884b7-d943-4541-8fe0-4802f435a573",
+          "displayName": "secret-1",
+          "startDateTime": "2025-02-27T00:00:00Z",
+          "endDateTime": "2027-02-27T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "d23f0824-128b-4f33-8c5c-7fd0a6a3a450"
+      ]
+    },
+    {
+      "id": "ae9c78bd-f8cd-4ec3-85b9-c09a26edf1bd",
+      "appId": "27855798-394a-4be9-9bea-705ec879b663",
+      "displayName": "analytics-bot",
+      "createdDateTime": "2023-11-08T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "b8c3a4d2-d34d-4c0d-b105-86671be03df0",
+          "displayName": "secret-1",
+          "startDateTime": "2023-11-08T00:00:00Z",
+          "endDateTime": "2025-11-07T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "92276658-1e27-41c0-8a6a-63ec24ede6a4"
+      ]
+    },
+    {
+      "id": "4ce3b0cc-1202-452f-9975-36b11cb4ba55",
+      "appId": "c38b48a2-b2d6-43a2-affb-726aa2e3f93a",
+      "displayName": "payroll-connector",
+      "createdDateTime": "2024-12-16T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "31135de9-9538-47d7-b18b-de0e86417b60",
+          "displayName": "secret-1",
+          "startDateTime": "2024-12-16T00:00:00Z",
+          "endDateTime": "2026-12-16T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [
+        {
+          "keyId": "ca5d5e7d-393c-4cdd-82c9-27b9635956be",
+          "displayName": "cert-1",
+          "startDateTime": "2024-12-16T00:00:00Z",
+          "endDateTime": "2025-12-16T00:00:00Z",
+          "type": "AsymmetricX509Cert",
+          "usage": "Verify"
+        }
+      ],
+      "owners": [
+        "8e81973e-0bec-47b0-b898-d190f9ebdacc"
+      ]
+    },
+    {
+      "id": "aca99fd0-e285-4ec6-bf91-428631b1891a",
+      "appId": "0593dba2-0e28-464f-8eb1-9fcaa64f7613",
+      "displayName": "helpdesk-exporter",
+      "createdDateTime": "2024-01-23T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "41db898e-14c2-432a-ab86-290ba5acd341",
+          "displayName": "secret-1",
+          "startDateTime": "2024-01-23T00:00:00Z",
+          "endDateTime": "2026-01-22T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [
+        {
+          "keyId": "ecd7570b-6ca0-4496-aad7-c7c03a53c176",
+          "displayName": "cert-1",
+          "startDateTime": "2024-01-23T00:00:00Z",
+          "endDateTime": "2025-01-22T00:00:00Z",
+          "type": "AsymmetricX509Cert",
+          "usage": "Verify"
+        }
+      ],
+      "owners": [
+        "90c192cf-d3ac-44af-8f21-ddb66cad4a26"
+      ]
+    },
+    {
+      "id": "7711b757-3b16-4943-b1a5-9c4ad1ebd086",
+      "appId": "c40f3609-4fcc-4a5c-b34e-51aff848a956",
+      "displayName": "payroll-exporter",
+      "createdDateTime": "2025-03-21T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "e3ab6283-c2ae-45d2-83d8-7a9738b079e1",
+          "displayName": "secret-1",
+          "startDateTime": "2025-03-21T00:00:00Z",
+          "endDateTime": "2027-03-21T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "8d116ece-1738-47d9-bd9c-172411e20b8f"
+      ]
+    },
+    {
+      "id": "2f217e72-0f65-4638-b5b9-4af30d456be0",
+      "appId": "6a56aac3-2454-48c8-989b-c9dcf95fe8a0",
+      "displayName": "analytics-pipeline",
+      "createdDateTime": "2025-03-05T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "b647e8a8-e5ee-4c91-b31b-bc4164b0bb14",
+          "displayName": "secret-1",
+          "startDateTime": "2025-03-05T00:00:00Z",
+          "endDateTime": "2027-03-05T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "90c192cf-d3ac-44af-8f21-ddb66cad4a26"
+      ]
+    },
+    {
+      "id": "54ea2061-fc27-4683-9fb6-d625d6d106fb",
+      "appId": "60ed33a0-b9b2-43e3-aa18-13454fd3e758",
+      "displayName": "ci-pipeline",
+      "createdDateTime": "2023-10-01T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "00bc22cb-1be4-45db-ab54-af7771436e1d",
+          "displayName": "secret-1",
+          "startDateTime": "2023-10-01T00:00:00Z",
+          "endDateTime": "2025-09-30T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "9531985d-5d9d-49f8-9818-e811892f902b"
+      ]
+    },
+    {
+      "id": "7243d47c-eb64-45c4-8aa1-a59c5f6a35d9",
+      "appId": "321a6ec1-7934-40b8-b48b-b0750c9c20ef",
+      "displayName": "monitoring-pipeline",
+      "createdDateTime": "2023-12-12T00:00:00Z",
+      "passwordCredentials": [
+        {
+          "keyId": "bcc0fd98-5d3f-49ce-92c4-641b316a2a12",
+          "displayName": "secret-1",
+          "startDateTime": "2023-12-12T00:00:00Z",
+          "endDateTime": "2025-12-11T00:00:00Z"
+        }
+      ],
+      "keyCredentials": [],
+      "owners": [
+        "0fd630f1-f29d-4da9-953f-48f1a09f76b5"
+      ]
+    }
+  ],
+  "servicePrincipals": [
+    {
+      "id": "0a097c97-6bf4-4c69-bd2c-af82eeeacbe2",
+      "appId": "9be4bcfc-49b6-4a08-b2e6-cc3ababced20",
+      "displayName": "legacy-mail-archiver",
+      "createdDateTime": "2021-09-18T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "b4d66a3a-4746-4a4d-8cdb-305fdd2e1609",
+      "appId": "14a0f9e7-7f1b-403c-9f15-82b0eab477d2",
+      "displayName": "inventory-sync",
+      "createdDateTime": "2024-02-21T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "b0c4312d-2020-4626-b3fe-39c0519088f5",
+      "appId": "2eae05cf-96d0-4c5f-94c2-8c2e7c26847f",
+      "displayName": "inventory-pipeline",
+      "createdDateTime": "2025-01-23T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "99c94309-570d-4195-9c24-42f9298cb3a5",
+      "appId": "1a81682c-64e5-4cad-a623-7a0465e7e423",
+      "displayName": "inventory-exporter",
+      "createdDateTime": "2023-03-27T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "24e4e25a-15fc-499e-8fd5-8dbe7bdc968b",
+      "appId": "4093f6de-a268-4a87-a607-679d6050914a",
+      "displayName": "ci-bot",
+      "createdDateTime": "2025-03-16T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "174c77a2-dd02-4e92-a496-36a2fa7f0eab",
+      "appId": "873be078-f3b7-450d-b373-ca533488f876",
+      "displayName": "helpdesk-pipeline",
+      "createdDateTime": "2023-06-23T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "4787f93b-ca44-4b86-8726-e25cfd56a926",
+      "appId": "66934036-d17e-4497-bd48-82a5ce5b2a92",
+      "displayName": "monitoring-connector",
+      "createdDateTime": "2022-12-07T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "5810d60e-a729-41b9-a8c1-47437abec539",
+      "appId": "78572976-3a12-417c-9a26-f88938703800",
+      "displayName": "helpdesk-bot",
+      "createdDateTime": "2024-04-29T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "28aaca51-b98c-47c2-95bd-448ff26149ed",
+      "appId": "551fd8f9-a2c6-4e45-8a04-c79f6f15b6ad",
+      "displayName": "intranet-connector",
+      "createdDateTime": "2023-09-09T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "b9f3635c-f88c-422b-8ca2-a92b03a56cc1",
+      "appId": "faf55496-988a-43fb-9396-30d69c9011ef",
+      "displayName": "backup-exporter",
+      "createdDateTime": "2022-09-10T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "5a9196f0-bd6b-481a-a8f6-e0bd0f977044",
+      "appId": "804c25d6-4aff-4cd1-b678-bc8d40783f0a",
+      "displayName": "hr-exporter",
+      "createdDateTime": "2025-03-09T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "7b8444d1-8e31-4041-87dd-aeb784b28054",
+      "appId": "2c1eea1f-2659-44a7-8c96-6f46c6aa7d55",
+      "displayName": "intranet-pipeline",
+      "createdDateTime": "2022-12-16T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "73ccef03-46f5-41b4-b156-d1ad330c16a3",
+      "appId": "e4ddf9b9-c28e-4907-8722-35c28fcd7f40",
+      "displayName": "payroll-sync",
+      "createdDateTime": "2023-07-11T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "e5a3863e-1f52-4265-88b0-07ee4d82feac",
+      "appId": "6471fde4-1f22-4dd0-aaa8-b9e0231b3e14",
+      "displayName": "billing-bot",
+      "createdDateTime": "2025-03-27T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "518ae452-5b4b-4b75-b21c-52966bd8c676",
+      "appId": "e28af604-65f4-4986-9818-9af4f3d74f82",
+      "displayName": "monitoring-sync",
+      "createdDateTime": "2025-02-20T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "0a227385-459c-445c-83fc-052715850a03",
+      "appId": "4ba2e161-9fb9-4f50-8476-8b8c54dd0ba5",
+      "displayName": "procurement-bot",
+      "createdDateTime": "2026-04-08T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "1289bafa-e531-4960-ace1-93c22eefa279",
+      "appId": "eb4ed2e3-895e-4b6b-a63c-fa5e67ec326a",
+      "displayName": "inventory-bot",
+      "createdDateTime": "2022-07-31T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "f81e54dd-1c05-42c6-b029-05313d0a270b",
+      "appId": "8d959c31-fe8a-44a1-96d2-a68c02f4b342",
+      "displayName": "ticketing-sync",
+      "createdDateTime": "2025-09-08T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "30803889-fa61-4774-8d11-8e3781728a07",
+      "appId": "721888ff-4a3a-4f99-b4b3-ff60c26e7a42",
+      "displayName": "hr-pipeline",
+      "createdDateTime": "2024-08-29T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "121ae3e6-03a6-4966-a13b-ca7fd644de2f",
+      "appId": "fb813921-3716-4c16-b00f-d7bb4ecadea2",
+      "displayName": "analytics-connector",
+      "createdDateTime": "2024-03-01T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "52d31e1b-8c0d-4033-bc23-25a9f8fdd208",
+      "appId": "759eb559-0b94-4f3a-8b05-e1aeb153d69c",
+      "displayName": "intranet-sync",
+      "createdDateTime": "2023-01-05T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "66465d28-24d4-489c-96fa-1421d129d067",
+      "appId": "4767e1fa-7982-4eb2-9579-da0a61b2480c",
+      "displayName": "billing-exporter",
+      "createdDateTime": "2026-05-13T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "250e7b34-a4aa-47b4-9e63-97d4b96245d3",
+      "appId": "a854c834-27be-4ab1-8023-6e49da6e6d8e",
+      "displayName": "inventory-connector",
+      "createdDateTime": "2023-02-01T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "8efba442-738e-4b77-95f8-60c3606a0deb",
+      "appId": "b6104b84-e490-4d49-8c47-93d795850e21",
+      "displayName": "helpdesk-connector",
+      "createdDateTime": "2026-04-13T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "130f27b2-cf28-465e-808f-c146794ec926",
+      "appId": "eeb89ff1-bf8e-41aa-91f2-d44dcc35e834",
+      "displayName": "backup-pipeline",
+      "createdDateTime": "2026-05-09T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "b16107f1-be43-4c7b-a6ca-f4a341023aed",
+      "appId": "c458272f-498d-4fa8-af06-bcf7e91457db",
+      "displayName": "billing-pipeline",
+      "createdDateTime": "2025-12-09T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "7912ef4a-efae-4d4e-95fa-8b65fa6672cd",
+      "appId": "76f4251e-4919-41a1-843b-aee9b578909c",
+      "displayName": "ci-exporter",
+      "createdDateTime": "2023-08-17T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "9a762d54-21f2-47e2-9c0b-b40ff3e6ca73",
+      "appId": "f21201e4-eaa3-456c-b5b7-e44863087e52",
+      "displayName": "procurement-connector",
+      "createdDateTime": "2023-11-07T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "321c1744-ed28-49c1-b09c-0afb1ebb0794",
+      "appId": "50ea7da7-6048-4e15-980d-c5ab6a8ad9cb",
+      "displayName": "hr-connector",
+      "createdDateTime": "2022-04-17T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "3fd3be98-261f-40df-af82-d1a3a28cf7b1",
+      "appId": "c172b298-6d94-4d6d-ace8-07995c57722e",
+      "displayName": "ticketing-connector",
+      "createdDateTime": "2023-01-25T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "6a34b371-78e1-4e70-abb7-1c682097798c",
+      "appId": "0caa7612-14a0-400b-b835-e8a534145e87",
+      "displayName": "procurement-sync",
+      "createdDateTime": "2023-04-07T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "6d6b987a-7330-4b95-825e-114fff18fe33",
+      "appId": "2ad64ce9-1ea7-4228-a4f5-4969ab3b74fe",
+      "displayName": "crm-sync",
+      "createdDateTime": "2023-08-30T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "452e704d-607a-4732-b5c2-e229862fe231",
+      "appId": "91d277f2-cf32-4d63-8223-b8aa5e49422a",
+      "displayName": "payroll-bot",
+      "createdDateTime": "2024-07-31T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "b5a29061-6cd9-462a-8841-1c07209342ca",
+      "appId": "627292f8-3f9a-4884-a594-09c145619fc0",
+      "displayName": "ticketing-exporter",
+      "createdDateTime": "2025-02-27T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "e5174ebd-c3c9-47e3-98b4-c831a5b89b2f",
+      "appId": "27855798-394a-4be9-9bea-705ec879b663",
+      "displayName": "analytics-bot",
+      "createdDateTime": "2023-11-08T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "4d307fe4-8998-4c50-82ad-9d2b004b7fd0",
+      "appId": "c38b48a2-b2d6-43a2-affb-726aa2e3f93a",
+      "displayName": "payroll-connector",
+      "createdDateTime": "2024-12-16T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "b2217139-08ba-4bd9-be31-8ad63a0ea6e1",
+      "appId": "0593dba2-0e28-464f-8eb1-9fcaa64f7613",
+      "displayName": "helpdesk-exporter",
+      "createdDateTime": "2024-01-23T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "7eea6fe1-9fa4-4dd6-b3b1-7af01be7f3cf",
+      "appId": "c40f3609-4fcc-4a5c-b34e-51aff848a956",
+      "displayName": "payroll-exporter",
+      "createdDateTime": "2025-03-21T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "145103c7-ff5e-4d1f-9cfb-0a06bb93c8eb",
+      "appId": "6a56aac3-2454-48c8-989b-c9dcf95fe8a0",
+      "displayName": "analytics-pipeline",
+      "createdDateTime": "2025-03-05T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "6b911f97-59f9-4b79-94ac-e1cb47a164e4",
+      "appId": "60ed33a0-b9b2-43e3-aa18-13454fd3e758",
+      "displayName": "ci-pipeline",
+      "createdDateTime": "2023-10-01T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "3f7dc86b-692a-4f0e-a1b4-9bf707c0909c",
+      "appId": "321a6ec1-7934-40b8-b48b-b0750c9c20ef",
+      "displayName": "monitoring-pipeline",
+      "createdDateTime": "2023-12-12T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "79a5fd62-1b75-4b20-bbde-a8c3d375eff1",
+      "appId": "f4337bd1-773a-4e02-b4ef-6142b72fac4a",
+      "displayName": "Contoso Meetings",
+      "createdDateTime": "2026-07-30T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "40449aa0-ca30-4218-a2f2-a21bc6bf4fa2",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "023a80a2-2ed5-4b12-bf1d-490eed97ec76",
+      "appId": "4da60990-bd0d-4cfe-ae59-b397cd751e08",
+      "displayName": "Fabrikam Chat",
+      "createdDateTime": "2026-04-10T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "26bc9858-c5d6-45e9-b12e-1de2d2a0169d",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "c841721e-c8a9-4814-9ca2-c13275f5c1a0",
+      "appId": "32830689-830a-419e-943a-51809880e88b",
+      "displayName": "Northwind eSign",
+      "createdDateTime": "2025-09-30T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "3f4f8b9d-28f1-481b-80bd-1d8464457ea4",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    },
+    {
+      "id": "292322d3-5364-464d-8b6b-feae8d76d7a1",
+      "appId": "1aefca62-e22b-44a6-ad32-a901faf20ac0",
+      "displayName": "Tailspin Whiteboard",
+      "createdDateTime": "2025-04-17T00:00:00Z",
+      "servicePrincipalType": "Application",
+      "appOwnerOrganizationId": "9fe5e399-43cf-4adf-9279-688cfce205cd",
+      "passwordCredentials": [],
+      "keyCredentials": [],
+      "owners": []
+    }
+  ],
+  "oauth2PermissionGrants": [
+    {
+      "id": "7e544d56-d096-4fd6-ae10-6c0ee9de0479",
+      "clientId": "79a5fd62-1b75-4b20-bbde-a8c3d375eff1",
+      "consentType": "AllPrincipals",
+      "principalId": null,
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "scope": "User.Read openid profile"
+    },
+    {
+      "id": "dc7a615d-53ea-4031-bc73-d5f49b750362",
+      "clientId": "023a80a2-2ed5-4b12-bf1d-490eed97ec76",
+      "consentType": "AllPrincipals",
+      "principalId": null,
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "scope": "User.Read openid profile"
+    },
+    {
+      "id": "08ab4ae4-a648-458c-9092-57f76862bf79",
+      "clientId": "c841721e-c8a9-4814-9ca2-c13275f5c1a0",
+      "consentType": "AllPrincipals",
+      "principalId": null,
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "scope": "User.Read openid profile"
+    },
+    {
+      "id": "6bca9b3f-18af-466c-b555-d6ae15866ffb",
+      "clientId": "292322d3-5364-464d-8b6b-feae8d76d7a1",
+      "consentType": "AllPrincipals",
+      "principalId": null,
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "scope": "User.Read openid profile"
+    }
+  ],
+  "appRoleAssignments": [
+    {
+      "id": "c3baea9e-13de-4f86-ab10-31d0f646e1f4",
+      "principalId": "0a097c97-6bf4-4c69-bd2c-af82eeeacbe2",
+      "principalDisplayName": "legacy-mail-archiver",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "c6f87718-6d76-407e-881e-d162ae2eb154",
+      "appRoleValue": "Mail.Read"
+    },
+    {
+      "id": "3b1287ff-f52d-4f5d-a164-99c9e25a7605",
+      "principalId": "b4d66a3a-4746-4a4d-8cdb-305fdd2e1609",
+      "principalDisplayName": "inventory-sync",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "26bb7dbd-2d1c-4af0-953e-7c2a26a2c0bd",
+      "principalId": "b4d66a3a-4746-4a4d-8cdb-305fdd2e1609",
+      "principalDisplayName": "inventory-sync",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "7f150524-34b9-45df-9e77-69b10f4205b4",
+      "appRoleValue": "Reports.Read.All"
+    },
+    {
+      "id": "f3aed0b6-c7ac-4491-9ef8-8334e647cb8f",
+      "principalId": "b0c4312d-2020-4626-b3fe-39c0519088f5",
+      "principalDisplayName": "inventory-pipeline",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "7f150524-34b9-45df-9e77-69b10f4205b4",
+      "appRoleValue": "Reports.Read.All"
+    },
+    {
+      "id": "895fd7b3-26b9-4c7f-9118-bb16000f49c8",
+      "principalId": "99c94309-570d-4195-9c24-42f9298cb3a5",
+      "principalDisplayName": "inventory-exporter",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "923a7369-94e3-4f91-9a61-dbe22e44158b",
+      "appRoleValue": "User.Read.All"
+    },
+    {
+      "id": "dfd43f37-1200-439d-8687-39fa9d1de2a0",
+      "principalId": "99c94309-570d-4195-9c24-42f9298cb3a5",
+      "principalDisplayName": "inventory-exporter",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "3f98e277-4cbd-47ad-9c90-a9587403e430",
+      "appRoleValue": "Files.Read.All"
+    },
+    {
+      "id": "d42fddbb-7a86-47a2-83c7-1b9abd87a865",
+      "principalId": "24e4e25a-15fc-499e-8fd5-8dbe7bdc968b",
+      "principalDisplayName": "ci-bot",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "8857f9a4-3908-4227-859d-b9165b0ee76f",
+      "principalId": "174c77a2-dd02-4e92-a496-36a2fa7f0eab",
+      "principalDisplayName": "helpdesk-pipeline",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "5464ecc2-80b0-408b-8770-24208aa4248c",
+      "principalId": "174c77a2-dd02-4e92-a496-36a2fa7f0eab",
+      "principalDisplayName": "helpdesk-pipeline",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "923a7369-94e3-4f91-9a61-dbe22e44158b",
+      "appRoleValue": "User.Read.All"
+    },
+    {
+      "id": "5822cb77-f4de-4c08-9aea-6429b1491e24",
+      "principalId": "4787f93b-ca44-4b86-8726-e25cfd56a926",
+      "principalDisplayName": "monitoring-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "b91ee9e5-efe0-4f07-8efe-2a1f727d8349",
+      "principalId": "4787f93b-ca44-4b86-8726-e25cfd56a926",
+      "principalDisplayName": "monitoring-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "923a7369-94e3-4f91-9a61-dbe22e44158b",
+      "appRoleValue": "User.Read.All"
+    },
+    {
+      "id": "b6246771-c845-4070-a377-1407e8e72789",
+      "principalId": "5810d60e-a729-41b9-a8c1-47437abec539",
+      "principalDisplayName": "helpdesk-bot",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "923a7369-94e3-4f91-9a61-dbe22e44158b",
+      "appRoleValue": "User.Read.All"
+    },
+    {
+      "id": "e7a46309-973f-4986-a6b1-cffc070d7109",
+      "principalId": "28aaca51-b98c-47c2-95bd-448ff26149ed",
+      "principalDisplayName": "intranet-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "18f135d2-5f55-4203-b018-50c5a38fd547",
+      "appRoleValue": "Group.Read.All"
+    },
+    {
+      "id": "31dec4f4-df2a-4b79-bc8e-80b36f0e2289",
+      "principalId": "b9f3635c-f88c-422b-8ca2-a92b03a56cc1",
+      "principalDisplayName": "backup-exporter",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "18f135d2-5f55-4203-b018-50c5a38fd547",
+      "appRoleValue": "Group.Read.All"
+    },
+    {
+      "id": "86048719-26de-4fdb-8825-ae562179b37d",
+      "principalId": "5a9196f0-bd6b-481a-a8f6-e0bd0f977044",
+      "principalDisplayName": "hr-exporter",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "7f150524-34b9-45df-9e77-69b10f4205b4",
+      "appRoleValue": "Reports.Read.All"
+    },
+    {
+      "id": "70ac06ac-df70-4017-84c9-d78d82b33599",
+      "principalId": "5a9196f0-bd6b-481a-a8f6-e0bd0f977044",
+      "principalDisplayName": "hr-exporter",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "0acd8be1-46e4-4990-b0f9-70583f9d52f9",
+      "principalId": "7b8444d1-8e31-4041-87dd-aeb784b28054",
+      "principalDisplayName": "intranet-pipeline",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "923a7369-94e3-4f91-9a61-dbe22e44158b",
+      "appRoleValue": "User.Read.All"
+    },
+    {
+      "id": "f132bf2d-e040-415c-a064-a11485f1115b",
+      "principalId": "73ccef03-46f5-41b4-b156-d1ad330c16a3",
+      "principalDisplayName": "payroll-sync",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "18f135d2-5f55-4203-b018-50c5a38fd547",
+      "appRoleValue": "Group.Read.All"
+    },
+    {
+      "id": "8f3c4be3-ec3b-4605-8274-a3ebed84e91e",
+      "principalId": "73ccef03-46f5-41b4-b156-d1ad330c16a3",
+      "principalDisplayName": "payroll-sync",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "23231e1e-e201-4522-80cb-acd0249a4584",
+      "principalId": "e5a3863e-1f52-4265-88b0-07ee4d82feac",
+      "principalDisplayName": "billing-bot",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "756b7289-8dd6-4cb9-9685-d62404fcd555",
+      "principalId": "518ae452-5b4b-4b75-b21c-52966bd8c676",
+      "principalDisplayName": "monitoring-sync",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "6c18d982-d1dc-4c53-a12a-8d9bc17a9262",
+      "principalId": "0a227385-459c-445c-83fc-052715850a03",
+      "principalDisplayName": "procurement-bot",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "1570266b-42b3-4755-8d37-880e16ac4191",
+      "principalId": "1289bafa-e531-4960-ace1-93c22eefa279",
+      "principalDisplayName": "inventory-bot",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "923a7369-94e3-4f91-9a61-dbe22e44158b",
+      "appRoleValue": "User.Read.All"
+    },
+    {
+      "id": "110e2cb6-38ef-4aeb-9b31-ccd29bb183e1",
+      "principalId": "1289bafa-e531-4960-ace1-93c22eefa279",
+      "principalDisplayName": "inventory-bot",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "eea7bb64-33a7-4568-ae5f-950c0ce5af69",
+      "principalId": "f81e54dd-1c05-42c6-b029-05313d0a270b",
+      "principalDisplayName": "ticketing-sync",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "a66d58b5-d1a4-401e-a887-ae221b35411b",
+      "principalId": "30803889-fa61-4774-8d11-8e3781728a07",
+      "principalDisplayName": "hr-pipeline",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "18f135d2-5f55-4203-b018-50c5a38fd547",
+      "appRoleValue": "Group.Read.All"
+    },
+    {
+      "id": "8bc08311-7eb8-4c57-a811-00a16ea330a1",
+      "principalId": "30803889-fa61-4774-8d11-8e3781728a07",
+      "principalDisplayName": "hr-pipeline",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "7f150524-34b9-45df-9e77-69b10f4205b4",
+      "appRoleValue": "Reports.Read.All"
+    },
+    {
+      "id": "d75d6769-aa4c-4c60-95a0-cce60e2ec40a",
+      "principalId": "121ae3e6-03a6-4966-a13b-ca7fd644de2f",
+      "principalDisplayName": "analytics-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "7f150524-34b9-45df-9e77-69b10f4205b4",
+      "appRoleValue": "Reports.Read.All"
+    },
+    {
+      "id": "aba8b9b3-8185-497c-9edb-9109618177ff",
+      "principalId": "121ae3e6-03a6-4966-a13b-ca7fd644de2f",
+      "principalDisplayName": "analytics-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "923a7369-94e3-4f91-9a61-dbe22e44158b",
+      "appRoleValue": "User.Read.All"
+    },
+    {
+      "id": "37c60e98-4f3e-485e-a1e4-37b7f735efe6",
+      "principalId": "52d31e1b-8c0d-4033-bc23-25a9f8fdd208",
+      "principalDisplayName": "intranet-sync",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "923a7369-94e3-4f91-9a61-dbe22e44158b",
+      "appRoleValue": "User.Read.All"
+    },
+    {
+      "id": "a1320b9d-4de2-48ad-8cb5-9aa705c22d3f",
+      "principalId": "66465d28-24d4-489c-96fa-1421d129d067",
+      "principalDisplayName": "billing-exporter",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "7f150524-34b9-45df-9e77-69b10f4205b4",
+      "appRoleValue": "Reports.Read.All"
+    },
+    {
+      "id": "816b2332-cfed-443b-b378-3a7cbbddbb9b",
+      "principalId": "250e7b34-a4aa-47b4-9e63-97d4b96245d3",
+      "principalDisplayName": "inventory-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "7f150524-34b9-45df-9e77-69b10f4205b4",
+      "appRoleValue": "Reports.Read.All"
+    },
+    {
+      "id": "d5be785a-9187-4f42-811e-7616c0bbe6ed",
+      "principalId": "250e7b34-a4aa-47b4-9e63-97d4b96245d3",
+      "principalDisplayName": "inventory-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "4cdd2055-930d-4eaf-94f4-733f3e7d1bfb",
+      "appRoleValue": "Application.ReadWrite.All"
+    },
+    {
+      "id": "3e9b768f-ae40-41e3-880c-b401a0506098",
+      "principalId": "8efba442-738e-4b77-95f8-60c3606a0deb",
+      "principalDisplayName": "helpdesk-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "923a7369-94e3-4f91-9a61-dbe22e44158b",
+      "appRoleValue": "User.Read.All"
+    },
+    {
+      "id": "bd65680c-3b11-45d9-b489-22d7c1a624dc",
+      "principalId": "130f27b2-cf28-465e-808f-c146794ec926",
+      "principalDisplayName": "backup-pipeline",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "18f135d2-5f55-4203-b018-50c5a38fd547",
+      "appRoleValue": "Group.Read.All"
+    },
+    {
+      "id": "7e736d5f-75d8-48a4-b9c9-c679a661f62c",
+      "principalId": "130f27b2-cf28-465e-808f-c146794ec926",
+      "principalDisplayName": "backup-pipeline",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "44ce4ab3-7c5d-42dc-8f87-7ae37b7fec4b",
+      "principalId": "b16107f1-be43-4c7b-a6ca-f4a341023aed",
+      "principalDisplayName": "billing-pipeline",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "18f135d2-5f55-4203-b018-50c5a38fd547",
+      "appRoleValue": "Group.Read.All"
+    },
+    {
+      "id": "b1330c3f-197a-44e2-ac08-4ba5f8f659ac",
+      "principalId": "b16107f1-be43-4c7b-a6ca-f4a341023aed",
+      "principalDisplayName": "billing-pipeline",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "923a7369-94e3-4f91-9a61-dbe22e44158b",
+      "appRoleValue": "User.Read.All"
+    },
+    {
+      "id": "81b1c025-d1e4-40a3-9393-2904757f1cba",
+      "principalId": "7912ef4a-efae-4d4e-95fa-8b65fa6672cd",
+      "principalDisplayName": "ci-exporter",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "e5d00a4d-7f75-45b5-bb3b-f4bf5d7cfed1",
+      "principalId": "9a762d54-21f2-47e2-9c0b-b40ff3e6ca73",
+      "principalDisplayName": "procurement-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "923a7369-94e3-4f91-9a61-dbe22e44158b",
+      "appRoleValue": "User.Read.All"
+    },
+    {
+      "id": "065b8c35-64e2-4602-bc73-b6c9e04b0dce",
+      "principalId": "9a762d54-21f2-47e2-9c0b-b40ff3e6ca73",
+      "principalDisplayName": "procurement-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "4d4ca9c7-67c9-4fb9-b365-06ecae7c8f09",
+      "principalId": "9a762d54-21f2-47e2-9c0b-b40ff3e6ca73",
+      "principalDisplayName": "procurement-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "c7a2ea20-b2f1-4c94-ae05-319acb5c7427",
+      "appRoleValue": "Directory.ReadWrite.All"
+    },
+    {
+      "id": "64950dc2-10a2-4b19-9f49-f0fc40d28406",
+      "principalId": "321c1744-ed28-49c1-b09c-0afb1ebb0794",
+      "principalDisplayName": "hr-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "5f93d180-c5ef-4cfb-b099-f27150cb407a",
+      "principalId": "3fd3be98-261f-40df-af82-d1a3a28cf7b1",
+      "principalDisplayName": "ticketing-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "7f150524-34b9-45df-9e77-69b10f4205b4",
+      "appRoleValue": "Reports.Read.All"
+    },
+    {
+      "id": "e25f4b1c-6d80-4e7c-b4c7-3f2bc8ff1c38",
+      "principalId": "3fd3be98-261f-40df-af82-d1a3a28cf7b1",
+      "principalDisplayName": "ticketing-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "f0d1ab56-e02f-4a72-a9d6-25c966692158",
+      "principalId": "3fd3be98-261f-40df-af82-d1a3a28cf7b1",
+      "principalDisplayName": "ticketing-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "57ee05cd-e009-42c7-bebf-f20686734721",
+      "appRoleValue": "RoleManagement.ReadWrite.Directory"
+    },
+    {
+      "id": "f9ee8bc8-bd1e-4912-bd31-3bee41785bc6",
+      "principalId": "6a34b371-78e1-4e70-abb7-1c682097798c",
+      "principalDisplayName": "procurement-sync",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "a7ef4f5d-67fd-4499-829a-7079a71f11b2",
+      "principalId": "6a34b371-78e1-4e70-abb7-1c682097798c",
+      "principalDisplayName": "procurement-sync",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "18f135d2-5f55-4203-b018-50c5a38fd547",
+      "appRoleValue": "Group.Read.All"
+    },
+    {
+      "id": "578a60d8-2cb8-414c-9739-10e33e7c6567",
+      "principalId": "6d6b987a-7330-4b95-825e-114fff18fe33",
+      "principalDisplayName": "crm-sync",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "18f135d2-5f55-4203-b018-50c5a38fd547",
+      "appRoleValue": "Group.Read.All"
+    },
+    {
+      "id": "5c327a6d-f7ba-48b6-9304-106e470b4fad",
+      "principalId": "452e704d-607a-4732-b5c2-e229862fe231",
+      "principalDisplayName": "payroll-bot",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "923a7369-94e3-4f91-9a61-dbe22e44158b",
+      "appRoleValue": "User.Read.All"
+    },
+    {
+      "id": "877b55cb-80de-4b3e-afcf-0e77203943f6",
+      "principalId": "452e704d-607a-4732-b5c2-e229862fe231",
+      "principalDisplayName": "payroll-bot",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "18f135d2-5f55-4203-b018-50c5a38fd547",
+      "appRoleValue": "Group.Read.All"
+    },
+    {
+      "id": "ed448d4e-ee24-4c43-a43a-b9e212b92a01",
+      "principalId": "b5a29061-6cd9-462a-8841-1c07209342ca",
+      "principalDisplayName": "ticketing-exporter",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "7f150524-34b9-45df-9e77-69b10f4205b4",
+      "appRoleValue": "Reports.Read.All"
+    },
+    {
+      "id": "daff9a0b-8721-4cf8-9359-d07aed9bf0b6",
+      "principalId": "b5a29061-6cd9-462a-8841-1c07209342ca",
+      "principalDisplayName": "ticketing-exporter",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "923a7369-94e3-4f91-9a61-dbe22e44158b",
+      "appRoleValue": "User.Read.All"
+    },
+    {
+      "id": "c844b8fd-0059-465a-8a1f-b43bc6e0673a",
+      "principalId": "e5174ebd-c3c9-47e3-98b4-c831a5b89b2f",
+      "principalDisplayName": "analytics-bot",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "923a7369-94e3-4f91-9a61-dbe22e44158b",
+      "appRoleValue": "User.Read.All"
+    },
+    {
+      "id": "eb7fe26b-91c3-498c-bb8a-27ba202ab6fa",
+      "principalId": "e5174ebd-c3c9-47e3-98b4-c831a5b89b2f",
+      "principalDisplayName": "analytics-bot",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "a060846c-20c2-4f71-b662-222e4dc4ac8c",
+      "principalId": "e5174ebd-c3c9-47e3-98b4-c831a5b89b2f",
+      "principalDisplayName": "analytics-bot",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "57ee05cd-e009-42c7-bebf-f20686734721",
+      "appRoleValue": "RoleManagement.ReadWrite.Directory"
+    },
+    {
+      "id": "3e0b25cd-e23f-43cc-96e3-a71ea502e8a8",
+      "principalId": "4d307fe4-8998-4c50-82ad-9d2b004b7fd0",
+      "principalDisplayName": "payroll-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "8c0856a4-3c19-4315-86ba-22dd79ad8999",
+      "principalId": "4d307fe4-8998-4c50-82ad-9d2b004b7fd0",
+      "principalDisplayName": "payroll-connector",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "18f135d2-5f55-4203-b018-50c5a38fd547",
+      "appRoleValue": "Group.Read.All"
+    },
+    {
+      "id": "01ba985a-32b5-48fd-a577-bb54aebcb0aa",
+      "principalId": "b2217139-08ba-4bd9-be31-8ad63a0ea6e1",
+      "principalDisplayName": "helpdesk-exporter",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "7f150524-34b9-45df-9e77-69b10f4205b4",
+      "appRoleValue": "Reports.Read.All"
+    },
+    {
+      "id": "d85bbb6b-bd37-429d-8ac7-ccc3cc0c6682",
+      "principalId": "b2217139-08ba-4bd9-be31-8ad63a0ea6e1",
+      "principalDisplayName": "helpdesk-exporter",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "18f135d2-5f55-4203-b018-50c5a38fd547",
+      "appRoleValue": "Group.Read.All"
+    },
+    {
+      "id": "aa50b96f-e90f-4651-aac2-6ae07c2c6a87",
+      "principalId": "7eea6fe1-9fa4-4dd6-b3b1-7af01be7f3cf",
+      "principalDisplayName": "payroll-exporter",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "18f135d2-5f55-4203-b018-50c5a38fd547",
+      "appRoleValue": "Group.Read.All"
+    },
+    {
+      "id": "0dea6e4e-64b9-4b1c-ac03-2e6b25795c18",
+      "principalId": "7eea6fe1-9fa4-4dd6-b3b1-7af01be7f3cf",
+      "principalDisplayName": "payroll-exporter",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "4cdd2055-930d-4eaf-94f4-733f3e7d1bfb",
+      "appRoleValue": "Application.ReadWrite.All"
+    },
+    {
+      "id": "ef95eee8-a708-48a7-af7d-ba0830d0a2b8",
+      "principalId": "145103c7-ff5e-4d1f-9cfb-0a06bb93c8eb",
+      "principalDisplayName": "analytics-pipeline",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "907a70c3-1012-4037-b64c-e4228c38fb29",
+      "appRoleValue": "Calendars.Read"
+    },
+    {
+      "id": "d252a617-c4cb-4038-9b4c-0d7361502dee",
+      "principalId": "6b911f97-59f9-4b79-94ac-e1cb47a164e4",
+      "principalDisplayName": "ci-pipeline",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "18f135d2-5f55-4203-b018-50c5a38fd547",
+      "appRoleValue": "Group.Read.All"
+    },
+    {
+      "id": "cda79077-1005-4d2c-b6cc-057308ec379a",
+      "principalId": "3f7dc86b-692a-4f0e-a1b4-9bf707c0909c",
+      "principalDisplayName": "monitoring-pipeline",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "923a7369-94e3-4f91-9a61-dbe22e44158b",
+      "appRoleValue": "User.Read.All"
+    },
+    {
+      "id": "31e7aed1-41cb-4c3a-8fdf-7cc6eb8a25fc",
+      "principalId": "3f7dc86b-692a-4f0e-a1b4-9bf707c0909c",
+      "principalDisplayName": "monitoring-pipeline",
+      "resourceId": "ae97ba94-d0ed-482f-8f6d-05584ef8aa38",
+      "resourceDisplayName": "Microsoft Graph",
+      "appRoleId": "18f135d2-5f55-4203-b018-50c5a38fd547",
+      "appRoleValue": "Group.Read.All"
+    }
+  ],
+  "directoryRoleAssignments": [
+    {
+      "id": "bf168da7-431d-4c3f-8b28-6c709df24d5e",
+      "principalId": "6b911f97-59f9-4b79-94ac-e1cb47a164e4",
+      "roleDefinitionId": "f429c622-f52b-4549-95c0-a74d45b669f7",
+      "roleName": "Directory Readers",
+      "directoryScopeId": "/"
+    },
+    {
+      "id": "b8b8f270-00f7-4d3c-8c22-cab7468fb596",
+      "principalId": "250e7b34-a4aa-47b4-9e63-97d4b96245d3",
+      "roleDefinitionId": "f429c622-f52b-4549-95c0-a74d45b669f7",
+      "roleName": "Directory Readers",
+      "directoryScopeId": "/"
+    },
+    {
+      "id": "10b99ac9-f178-477f-b24d-04fda24c8407",
+      "principalId": "130f27b2-cf28-465e-808f-c146794ec926",
+      "roleDefinitionId": "ce3fa028-ea9d-48b2-9877-2790c1726f06",
+      "roleName": "User Administrator",
+      "directoryScopeId": "/"
+    }
+  ]
+}
